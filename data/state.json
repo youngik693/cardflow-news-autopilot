@@ -7081,7 +7081,7 @@
   ],
   "signals": [],
   "lastRun": {
-    "at": "2026-12-06T23:37:37.869Z",
+    "at": "2026-12-07T04:34:57.595Z",
     "sources": [
       {
         "provider": "daum",
@@ -7098,11 +7098,11 @@
     "eligible": 0,
     "status": "awaiting_connections",
     "sourceWatch": {
-      "checked": 22,
+      "checked": 21,
       "changed": 4,
       "failed": 3,
       "initial": 0,
-      "at": "2026-12-06T23:37:29.555Z"
+      "at": "2026-12-07T04:34:45.332Z"
     },
     "draftStatus": "no_new_commercial_candidate",
     "blockers": [
@@ -7156,7 +7156,7 @@
     }
   ],
   "commercialDashboard": {
-    "updatedAt": "2026-12-06T23:37:37.870Z",
+    "updatedAt": "2026-12-07T04:34:57.596Z",
     "offers": [
       {
         "id": "creative_only",
@@ -7281,7 +7281,7 @@
       "at": "2026-10-21T03:13:07.287Z",
       "invalidation": {
         "reason": "SOURCE_UNVERIFIED",
-        "at": "2026-12-06T23:37:29.930Z",
+        "at": "2026-12-07T04:34:45.444Z",
         "sourceId": "tesla-kr-connectivity"
       },
       "publicationAuthorized": false,
@@ -7401,13 +7401,6 @@
       "firstSeenAt": "2026-11-07T07:13:39.898Z",
       "lastSeenAt": "2026-11-07T07:13:39.898Z",
       "priority": true
-    },
-    {
-      "url": "https://v.daum.net/v/20261107060301795",
-      "storyKey": "5c10d189ac2b23229a5125f8",
-      "firstSeenAt": "2026-11-06T21:44:44.340Z",
-      "lastSeenAt": "2026-11-07T01:15:52.828Z",
-      "priority": true
     }
   ],
   "sourceSnapshots": {
@@ -7415,14 +7408,14 @@
       "sourceId": "tesla-ir-updates",
       "url": "https://ir.tesla.com/",
       "status": "unverified",
-      "lastAttemptAt": "2026-12-06T23:37:29.929Z",
+      "lastAttemptAt": "2026-12-07T04:34:45.443Z",
       "error": "SOURCE_HTTP_403"
     },
     "tesla-sec-updates": {
       "sourceId": "tesla-sec-updates",
       "url": "https://ir.tesla.com/sec-filings",
       "status": "unverified",
-      "lastAttemptAt": "2026-12-06T23:37:29.930Z",
+      "lastAttemptAt": "2026-12-07T04:34:45.444Z",
       "error": "SOURCE_HTTP_403"
     },
     "tesla-proxy-20261019": {
@@ -7434,7 +7427,7 @@
       "links": [],
       "modifiedAt": null,
       "lastModified": "Mon, 19 Oct 2026 10:16:00 GMT",
-      "fetchedAt": "2026-12-06T23:37:29.929Z",
+      "fetchedAt": "2026-12-07T04:34:45.443Z",
       "status": "checked",
       "coverage": "registered_public_endpoint_only",
       "lastChangedAt": null
@@ -7443,7 +7436,7 @@
       "sourceId": "tesla-kr-connectivity",
       "url": "https://www.tesla.com/ko_kr/support/connectivity",
       "status": "unverified",
-      "lastAttemptAt": "2026-12-06T23:37:29.930Z",
+      "lastAttemptAt": "2026-12-07T04:34:45.444Z",
       "error": "SOURCE_HTTP_403"
     },
     "customs-release-updates": {
@@ -7451,10 +7444,8 @@
       "url": "https://customs.go.kr/kcs/na/ntt/selectNttList.do?bbsId=1362&mi=2891",
       "scope": "public_text",
       "role": "discovery",
-      "sha256": "5799b909c920be78c5d39d825107d262b26d1a6143a7b73931fa41d9065e9943",
+      "sha256": "7dda7466cbb0b6df26804eb3fe5b9a393b6fee2fa89a850d70e4b75ad8f698f6",
       "links": [
-        "https://customs.go.kr/kcs/na/ntt/selectNttInfo.do?bbsId=1362&mi=2891&nttSn=10184863&nttSnUrl=b30598609ce92976c025975bc29f275b",
-        "https://customs.go.kr/kcs/na/ntt/selectNttInfo.do?bbsId=1362&mi=2891&nttSn=10184963&nttSnUrl=866acbcc51357561b79507f41630e7a0",
         "https://customs.go.kr/kcs/na/ntt/selectNttInfo.do?bbsId=1362&mi=2891&nttSn=10185204&nttSnUrl=b03a9d261f991a110951aee142529601",
         "https://customs.go.kr/kcs/na/ntt/selectNttInfo.do?bbsId=1362&mi=2891&nttSn=10185223&nttSnUrl=3c9940e843d2c0b8db311f42679ab694",
         "https://customs.go.kr/kcs/na/ntt/selectNttInfo.do?bbsId=1362&mi=2891&nttSn=10185303&nttSnUrl=888703662c144fdbe44fbff104c65285",
@@ -7462,56 +7453,58 @@
         "https://customs.go.kr/kcs/na/ntt/selectNttInfo.do?bbsId=1362&mi=2891&nttSn=10185564&nttSnUrl=65d0aa6b630a7783acc417c552d847ab",
         "https://customs.go.kr/kcs/na/ntt/selectNttInfo.do?bbsId=1362&mi=2891&nttSn=10185566&nttSnUrl=c54eb91f0a0b208da9d33bf812864339",
         "https://customs.go.kr/kcs/na/ntt/selectNttInfo.do?bbsId=1362&mi=2891&nttSn=10185603&nttSnUrl=1706c8aece81faac14d7d67ad8bc4a3b",
-        "https://customs.go.kr/kcs/na/ntt/selectNttInfo.do?bbsId=1362&mi=2891&nttSn=10185632&nttSnUrl=1628739b6f69567ef4c8177b9141dd1d"
+        "https://customs.go.kr/kcs/na/ntt/selectNttInfo.do?bbsId=1362&mi=2891&nttSn=10185632&nttSnUrl=1628739b6f69567ef4c8177b9141dd1d",
+        "https://customs.go.kr/kcs/na/ntt/selectNttInfo.do?bbsId=1362&mi=2891&nttSn=10185706&nttSnUrl=3dbacded79e98ac7654f179d01ef2233",
+        "https://customs.go.kr/kcs/na/ntt/selectNttInfo.do?bbsId=1362&mi=2891&nttSn=10185707&nttSnUrl=6350b16461c5dd0a7ed73277d3265080"
       ],
       "modifiedAt": null,
       "lastModified": null,
-      "fetchedAt": "2026-12-06T23:37:31.778Z",
+      "fetchedAt": "2026-12-07T04:34:51.330Z",
       "status": "checked",
       "coverage": "registered_public_endpoint_only",
-      "lastChangedAt": "2026-12-06T23:37:33.860Z"
+      "lastChangedAt": "2026-12-07T04:34:54.073Z"
     },
     "customs-exports-20261021": {
       "sourceId": "customs-exports-20261021",
       "url": "https://customs.go.kr/kcs/na/ntt/selectNttInfo.do?bbsId=1362&mi=2891&nttSn=10180465&nttSnUrl=3b279b0d8ae0387ac138c4741fb65b67",
       "scope": "public_text",
       "role": "evidence",
-      "sha256": "0b7188b7f1ecd96d2bc0479917c24d832c3b7d4ad4da31c413ae5596032f3c09",
+      "sha256": "7b55ac3f8b0f61afa115422ca74212c1b45d7e53f0b2210bee521d8004fdadab",
       "links": [],
       "modifiedAt": null,
       "lastModified": null,
-      "fetchedAt": "2026-12-06T23:37:32.456Z",
+      "fetchedAt": "2026-12-07T04:34:54.073Z",
       "status": "checked",
       "coverage": "registered_public_endpoint_only",
-      "lastChangedAt": "2026-12-06T23:37:33.860Z"
+      "lastChangedAt": "2026-12-07T04:34:54.073Z"
     },
     "youth-savings-20261006": {
       "sourceId": "youth-savings-20261006",
       "url": "https://fsc.go.kr/po010104/87880",
       "scope": "public_text",
       "role": "evidence",
-      "sha256": "3d2d97093ca730ab5727399a7f76a4351eacc5abd8e74504c2cd0a9b27a88c1d",
+      "sha256": "4407f0cc0595ca942f8103b36bf6477e69985fae8efde8bd48b589b251695005",
       "links": [],
       "modifiedAt": null,
       "lastModified": null,
-      "fetchedAt": "2026-12-06T23:37:33.342Z",
+      "fetchedAt": "2026-12-07T04:34:49.237Z",
       "status": "checked",
       "coverage": "registered_public_endpoint_only",
-      "lastChangedAt": "2026-12-06T23:37:33.860Z"
+      "lastChangedAt": "2026-12-07T04:34:54.073Z"
     },
     "october-policy-confirmed": {
       "sourceId": "october-policy-confirmed",
       "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148972822",
       "scope": "public_text",
       "role": "evidence",
-      "sha256": "22f02e92dd41dc6d17df2dd1951bb63fe9e63065f201e22937e5b185db2f42cd",
+      "sha256": "6e2b3ca0233451efddcfe67e7f75188bf139a5ea1f3d67346b5561e47f28b519",
       "links": [],
       "modifiedAt": null,
       "lastModified": null,
-      "fetchedAt": "2026-12-06T23:37:33.860Z",
+      "fetchedAt": "2026-12-07T04:34:49.785Z",
       "status": "checked",
       "coverage": "registered_public_endpoint_only",
-      "lastChangedAt": "2026-12-06T23:37:33.860Z"
+      "lastChangedAt": "2026-12-07T04:34:54.073Z"
     },
     "article-a75e0a4c1e046f79d409": {
       "sourceId": "article-a75e0a4c1e046f79d409",
@@ -19438,7 +19431,7 @@
       "links": [],
       "modifiedAt": null,
       "lastModified": null,
-      "fetchedAt": "2026-12-06T23:37:37.419Z",
+      "fetchedAt": "2026-12-07T04:34:57.479Z",
       "status": "checked",
       "coverage": "public_head_metadata_only",
       "lastChangedAt": null
@@ -19704,7 +19697,7 @@
       "links": [],
       "modifiedAt": null,
       "lastModified": null,
-      "fetchedAt": "2026-12-06T23:37:37.286Z",
+      "fetchedAt": "2026-12-07T04:34:57.595Z",
       "status": "checked",
       "coverage": "public_head_metadata_only",
       "lastChangedAt": null
@@ -19858,7 +19851,7 @@
       "links": [],
       "modifiedAt": null,
       "lastModified": null,
-      "fetchedAt": "2026-12-06T23:37:37.308Z",
+      "fetchedAt": "2026-12-07T04:34:57.454Z",
       "status": "checked",
       "coverage": "public_head_metadata_only",
       "lastChangedAt": null
@@ -19900,7 +19893,7 @@
       "links": [],
       "modifiedAt": null,
       "lastModified": null,
-      "fetchedAt": "2026-12-06T23:37:37.392Z",
+      "fetchedAt": "2026-12-07T04:34:57.442Z",
       "status": "checked",
       "coverage": "public_head_metadata_only",
       "lastChangedAt": null
@@ -19928,7 +19921,7 @@
       "links": [],
       "modifiedAt": null,
       "lastModified": null,
-      "fetchedAt": "2026-12-06T23:37:36.889Z",
+      "fetchedAt": "2026-12-07T04:34:57.043Z",
       "status": "checked",
       "coverage": "public_head_metadata_only",
       "lastChangedAt": null
@@ -19998,7 +19991,7 @@
       "links": [],
       "modifiedAt": null,
       "lastModified": null,
-      "fetchedAt": "2026-12-06T23:37:36.512Z",
+      "fetchedAt": "2026-12-07T04:34:56.849Z",
       "status": "checked",
       "coverage": "public_head_metadata_only",
       "lastChangedAt": null
@@ -20040,7 +20033,7 @@
       "links": [],
       "modifiedAt": null,
       "lastModified": null,
-      "fetchedAt": "2026-12-06T23:37:36.666Z",
+      "fetchedAt": "2026-12-07T04:34:56.840Z",
       "status": "checked",
       "coverage": "public_head_metadata_only",
       "lastChangedAt": null
@@ -20054,7 +20047,7 @@
       "links": [],
       "modifiedAt": null,
       "lastModified": null,
-      "fetchedAt": "2026-12-06T23:37:36.679Z",
+      "fetchedAt": "2026-12-07T04:34:56.946Z",
       "status": "checked",
       "coverage": "public_head_metadata_only",
       "lastChangedAt": null
@@ -20068,7 +20061,7 @@
       "links": [],
       "modifiedAt": null,
       "lastModified": null,
-      "fetchedAt": "2026-12-06T23:37:36.196Z",
+      "fetchedAt": "2026-12-07T04:34:56.442Z",
       "status": "checked",
       "coverage": "public_head_metadata_only",
       "lastChangedAt": null
@@ -20082,7 +20075,7 @@
       "links": [],
       "modifiedAt": null,
       "lastModified": null,
-      "fetchedAt": "2026-12-06T23:37:36.120Z",
+      "fetchedAt": "2026-12-07T04:34:56.448Z",
       "status": "checked",
       "coverage": "public_head_metadata_only",
       "lastChangedAt": null
@@ -20096,7 +20089,7 @@
       "links": [],
       "modifiedAt": null,
       "lastModified": null,
-      "fetchedAt": "2026-12-06T23:37:36.120Z",
+      "fetchedAt": "2026-12-07T04:34:56.192Z",
       "status": "checked",
       "coverage": "public_head_metadata_only",
       "lastChangedAt": null
@@ -20110,7 +20103,7 @@
       "links": [],
       "modifiedAt": null,
       "lastModified": null,
-      "fetchedAt": "2026-12-06T23:37:36.049Z",
+      "fetchedAt": "2026-12-07T04:34:56.347Z",
       "status": "checked",
       "coverage": "public_head_metadata_only",
       "lastChangedAt": null
@@ -20124,7 +20117,7 @@
       "links": [],
       "modifiedAt": null,
       "lastModified": null,
-      "fetchedAt": "2026-12-06T23:37:35.723Z",
+      "fetchedAt": "2026-12-07T04:34:55.819Z",
       "status": "checked",
       "coverage": "public_head_metadata_only",
       "lastChangedAt": null
@@ -20138,7 +20131,7 @@
       "links": [],
       "modifiedAt": null,
       "lastModified": null,
-      "fetchedAt": "2026-12-06T23:37:35.594Z",
+      "fetchedAt": "2026-12-07T04:34:55.779Z",
       "status": "checked",
       "coverage": "public_head_metadata_only",
       "lastChangedAt": null
@@ -20152,7 +20145,7 @@
       "links": [],
       "modifiedAt": null,
       "lastModified": null,
-      "fetchedAt": "2026-12-06T23:37:35.449Z",
+      "fetchedAt": "2026-12-07T04:34:55.764Z",
       "status": "checked",
       "coverage": "public_head_metadata_only",
       "lastChangedAt": null
@@ -20166,7 +20159,7 @@
       "links": [],
       "modifiedAt": null,
       "lastModified": null,
-      "fetchedAt": "2026-12-06T23:37:35.475Z",
+      "fetchedAt": "2026-12-07T04:34:55.742Z",
       "status": "checked",
       "coverage": "public_head_metadata_only",
       "lastChangedAt": null
@@ -23785,7 +23778,7 @@
         "tesla-sec-updates",
         "tesla-kr-connectivity"
       ],
-      "updatedAt": "2026-12-06T23:37:29.930Z"
+      "updatedAt": "2026-12-07T04:34:45.444Z"
     },
     {
       "storyKey": "exports-household-20261021",
@@ -23801,7 +23794,7 @@
         "youth-savings-20261006",
         "october-policy-confirmed"
       ],
-      "updatedAt": "2026-12-06T23:37:33.860Z"
+      "updatedAt": "2026-12-07T04:34:54.073Z"
     },
     {
       "storyKey": "5cd879fad3f74bfbe0471c1b",
@@ -23817,18 +23810,18 @@
     }
   ],
   "sourceWatchLastRun": {
-    "checked": 22,
+    "checked": 21,
     "changed": 4,
     "failed": 3,
     "initial": 0,
-    "at": "2026-12-06T23:37:29.555Z"
+    "at": "2026-12-07T04:34:45.332Z"
   },
   "slotOutcomes": [
     {
       "key": "my.love.manual|2026-10-21T07:00:00.000Z",
       "slotAt": "2026-10-21T16:00:00+09:00",
       "status": "SKIPPED",
-      "checkedAt": "2026-12-06T23:37:37.870Z",
+      "checkedAt": "2026-12-07T04:34:57.596Z",
       "reasons": [
         "OPERATIONAL_CAP_REACHED",
         "ANTHROPIC_LOCAL_KEY_UNAVAILABLE",
@@ -23844,7 +23837,7 @@
       "key": "my.love.manual|2026-10-21T07:30:00.000Z",
       "slotAt": "2026-10-21T16:30:00+09:00",
       "status": "SKIPPED",
-      "checkedAt": "2026-12-06T23:37:37.870Z",
+      "checkedAt": "2026-12-07T04:34:57.596Z",
       "reasons": [
         "OPERATIONAL_CAP_REACHED",
         "INDEPENDENT_VERIFIER_NOT_CONNECTED",
@@ -23859,7 +23852,7 @@
       "key": "my.love.manual|2026-10-21T08:00:00.000Z",
       "slotAt": "2026-10-21T17:00:00+09:00",
       "status": "SKIPPED",
-      "checkedAt": "2026-12-06T23:37:37.870Z",
+      "checkedAt": "2026-12-07T04:34:57.596Z",
       "reasons": [
         "OPERATIONAL_CAP_REACHED",
         "INDEPENDENT_VERIFIER_NOT_CONNECTED",
@@ -23874,7 +23867,7 @@
       "key": "my.love.manual|2026-10-21T08:30:00.000Z",
       "slotAt": "2026-10-21T17:30:00+09:00",
       "status": "SKIPPED",
-      "checkedAt": "2026-12-06T23:37:37.870Z",
+      "checkedAt": "2026-12-07T04:34:57.596Z",
       "reasons": [
         "OPERATIONAL_CAP_REACHED",
         "INDEPENDENT_VERIFIER_NOT_CONNECTED",
