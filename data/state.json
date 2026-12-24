@@ -7081,7 +7081,7 @@
   ],
   "signals": [],
   "lastRun": {
-    "at": "2026-12-24T07:55:15.394Z",
+    "at": "2026-12-24T15:15:47.421Z",
     "sources": [
       {
         "provider": "daum",
@@ -7098,11 +7098,11 @@
     "eligible": 0,
     "status": "awaiting_connections",
     "sourceWatch": {
-      "checked": 1,
-      "changed": 0,
-      "failed": 7,
+      "checked": 5,
+      "changed": 4,
+      "failed": 3,
       "initial": 0,
-      "at": "2026-12-24T07:55:04.900Z"
+      "at": "2026-12-24T15:15:43.186Z"
     },
     "draftStatus": "no_new_commercial_candidate",
     "blockers": [
@@ -7156,7 +7156,7 @@
     }
   ],
   "commercialDashboard": {
-    "updatedAt": "2026-12-24T07:55:15.395Z",
+    "updatedAt": "2026-12-24T15:15:47.422Z",
     "offers": [
       {
         "id": "creative_only",
@@ -7281,7 +7281,7 @@
       "at": "2026-10-21T03:13:07.287Z",
       "invalidation": {
         "reason": "SOURCE_UNVERIFIED",
-        "at": "2026-12-24T07:55:05.187Z",
+        "at": "2026-12-24T15:15:43.654Z",
         "sourceId": "tesla-kr-connectivity"
       },
       "publicationAuthorized": false,
@@ -7295,14 +7295,14 @@
       "sourceId": "tesla-ir-updates",
       "url": "https://ir.tesla.com/",
       "status": "unverified",
-      "lastAttemptAt": "2026-12-24T07:55:05.187Z",
+      "lastAttemptAt": "2026-12-24T15:15:43.654Z",
       "error": "SOURCE_HTTP_403"
     },
     "tesla-sec-updates": {
       "sourceId": "tesla-sec-updates",
       "url": "https://ir.tesla.com/sec-filings",
       "status": "unverified",
-      "lastAttemptAt": "2026-12-24T07:55:05.187Z",
+      "lastAttemptAt": "2026-12-24T15:15:43.654Z",
       "error": "SOURCE_HTTP_403"
     },
     "tesla-proxy-20261019": {
@@ -7314,7 +7314,7 @@
       "links": [],
       "modifiedAt": null,
       "lastModified": "Mon, 19 Oct 2026 10:16:00 GMT",
-      "fetchedAt": "2026-12-24T07:55:05.187Z",
+      "fetchedAt": "2026-12-24T15:15:43.654Z",
       "status": "checked",
       "coverage": "registered_public_endpoint_only",
       "lastChangedAt": null
@@ -7323,7 +7323,7 @@
       "sourceId": "tesla-kr-connectivity",
       "url": "https://www.tesla.com/ko_kr/support/connectivity",
       "status": "unverified",
-      "lastAttemptAt": "2026-12-24T07:55:05.187Z",
+      "lastAttemptAt": "2026-12-24T15:15:43.654Z",
       "error": "SOURCE_HTTP_403"
     },
     "customs-release-updates": {
@@ -7331,7 +7331,7 @@
       "url": "https://customs.go.kr/kcs/na/ntt/selectNttList.do?bbsId=1362&mi=2891",
       "scope": "public_text",
       "role": "discovery",
-      "sha256": "786369496fa2b5c4f6d8b49d02c9837225ba57703223cd9ce7c5e523a0f10f35",
+      "sha256": "3151ef72e25c95d4fca001b235d3f0bfee4374b10a176f8a67d2c29def199b68",
       "links": [
         "https://customs.go.kr/kcs/na/ntt/selectNttInfo.do?bbsId=1362&mi=2891&nttSn=10186546&nttSnUrl=ec221f286536f470e125d6ab8e8806c6",
         "https://customs.go.kr/kcs/na/ntt/selectNttInfo.do?bbsId=1362&mi=2891&nttSn=10186863&nttSnUrl=09c0c7f2420b21438431f5532188aaa4",
@@ -7346,60 +7346,52 @@
       ],
       "modifiedAt": null,
       "lastModified": null,
-      "fetchedAt": "2026-12-24T01:44:15.777Z",
-      "status": "unverified",
+      "fetchedAt": "2026-12-24T15:15:45.768Z",
+      "status": "checked",
       "coverage": "registered_public_endpoint_only",
-      "lastChangedAt": "2026-12-24T01:44:17.491Z",
-      "lastAttemptAt": "2026-12-24T07:55:15.394Z",
-      "error": "SOURCE_FETCH_FAILED"
+      "lastChangedAt": "2026-12-24T15:15:47.420Z"
     },
     "customs-exports-20261021": {
       "sourceId": "customs-exports-20261021",
       "url": "https://customs.go.kr/kcs/na/ntt/selectNttInfo.do?bbsId=1362&mi=2891&nttSn=10180465&nttSnUrl=3b279b0d8ae0387ac138c4741fb65b67",
       "scope": "public_text",
       "role": "evidence",
-      "sha256": "d180ec43d7b0261637215c1466f242e4c0096b21551eb503e6f2ca9f29b6e16b",
+      "sha256": "8cbadfd88fea26eed4a8242ad9f9df8967f07944f1e8eb563a167e477f50b99d",
       "links": [],
       "modifiedAt": null,
       "lastModified": null,
-      "fetchedAt": "2026-12-24T01:44:16.437Z",
-      "status": "unverified",
+      "fetchedAt": "2026-12-24T15:15:46.341Z",
+      "status": "checked",
       "coverage": "registered_public_endpoint_only",
-      "lastChangedAt": "2026-12-24T01:44:17.491Z",
-      "lastAttemptAt": "2026-12-24T07:55:15.394Z",
-      "error": "SOURCE_FETCH_FAILED"
+      "lastChangedAt": "2026-12-24T15:15:47.421Z"
     },
     "youth-savings-20261006": {
       "sourceId": "youth-savings-20261006",
       "url": "https://fsc.go.kr/po010104/87880",
       "scope": "public_text",
       "role": "evidence",
-      "sha256": "0d96a3a81adfa7be3d5acb3dbf437299aabccea8704b422abfdbcb6ff6c4022a",
+      "sha256": "363fd816670ba091ce159a4759f70f121f22231c7d5756038c09aad1b9c506a2",
       "links": [],
       "modifiedAt": null,
       "lastModified": null,
-      "fetchedAt": "2026-12-24T01:44:17.102Z",
-      "status": "unverified",
+      "fetchedAt": "2026-12-24T15:15:47.232Z",
+      "status": "checked",
       "coverage": "registered_public_endpoint_only",
-      "lastChangedAt": "2026-12-24T01:44:17.491Z",
-      "lastAttemptAt": "2026-12-24T07:55:15.394Z",
-      "error": "SOURCE_FETCH_FAILED"
+      "lastChangedAt": "2026-12-24T15:15:47.421Z"
     },
     "october-policy-confirmed": {
       "sourceId": "october-policy-confirmed",
       "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148972822",
       "scope": "public_text",
       "role": "evidence",
-      "sha256": "ad57b3594b6ce66870158b8f3e1692780d19a7437923001b2d5aeb27435e9eec",
+      "sha256": "daedc63809f06065f0827f6271e135b89a96a24e43d3fc82a8860663d7762c16",
       "links": [],
       "modifiedAt": null,
       "lastModified": null,
-      "fetchedAt": "2026-12-24T01:44:17.491Z",
-      "status": "unverified",
+      "fetchedAt": "2026-12-24T15:15:47.420Z",
+      "status": "checked",
       "coverage": "registered_public_endpoint_only",
-      "lastChangedAt": "2026-12-24T01:44:17.491Z",
-      "lastAttemptAt": "2026-12-24T07:55:15.394Z",
-      "error": "SOURCE_FETCH_FAILED"
+      "lastChangedAt": "2026-12-24T15:15:47.421Z"
     },
     "article-a75e0a4c1e046f79d409": {
       "sourceId": "article-a75e0a4c1e046f79d409",
@@ -23673,7 +23665,7 @@
         "tesla-sec-updates",
         "tesla-kr-connectivity"
       ],
-      "updatedAt": "2026-12-24T07:55:05.187Z"
+      "updatedAt": "2026-12-24T15:15:43.654Z"
     },
     {
       "storyKey": "exports-household-20261021",
@@ -23690,7 +23682,7 @@
         "youth-savings-20261006",
         "october-policy-confirmed"
       ],
-      "updatedAt": "2026-12-24T07:55:15.394Z"
+      "updatedAt": "2026-12-24T15:15:47.421Z"
     },
     {
       "storyKey": "5cd879fad3f74bfbe0471c1b",
@@ -23706,18 +23698,18 @@
     }
   ],
   "sourceWatchLastRun": {
-    "checked": 1,
-    "changed": 0,
-    "failed": 7,
+    "checked": 5,
+    "changed": 4,
+    "failed": 3,
     "initial": 0,
-    "at": "2026-12-24T07:55:04.900Z"
+    "at": "2026-12-24T15:15:43.186Z"
   },
   "slotOutcomes": [
     {
       "key": "my.love.manual|2026-10-21T07:00:00.000Z",
       "slotAt": "2026-10-21T16:00:00+09:00",
       "status": "SKIPPED",
-      "checkedAt": "2026-12-24T07:55:15.395Z",
+      "checkedAt": "2026-12-24T15:15:47.422Z",
       "reasons": [
         "OPERATIONAL_CAP_REACHED",
         "ANTHROPIC_LOCAL_KEY_UNAVAILABLE",
@@ -23733,7 +23725,7 @@
       "key": "my.love.manual|2026-10-21T07:30:00.000Z",
       "slotAt": "2026-10-21T16:30:00+09:00",
       "status": "SKIPPED",
-      "checkedAt": "2026-12-24T07:55:15.395Z",
+      "checkedAt": "2026-12-24T15:15:47.422Z",
       "reasons": [
         "OPERATIONAL_CAP_REACHED",
         "INDEPENDENT_VERIFIER_NOT_CONNECTED",
@@ -23748,7 +23740,7 @@
       "key": "my.love.manual|2026-10-21T08:00:00.000Z",
       "slotAt": "2026-10-21T17:00:00+09:00",
       "status": "SKIPPED",
-      "checkedAt": "2026-12-24T07:55:15.395Z",
+      "checkedAt": "2026-12-24T15:15:47.422Z",
       "reasons": [
         "OPERATIONAL_CAP_REACHED",
         "INDEPENDENT_VERIFIER_NOT_CONNECTED",
@@ -23763,7 +23755,7 @@
       "key": "my.love.manual|2026-10-21T08:30:00.000Z",
       "slotAt": "2026-10-21T17:30:00+09:00",
       "status": "SKIPPED",
-      "checkedAt": "2026-12-24T07:55:15.395Z",
+      "checkedAt": "2026-12-24T15:15:47.422Z",
       "reasons": [
         "OPERATIONAL_CAP_REACHED",
         "INDEPENDENT_VERIFIER_NOT_CONNECTED",
